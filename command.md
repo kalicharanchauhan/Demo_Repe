@@ -22,9 +22,9 @@ git remote -v
     (To see the remote(cloud) machin).
 git pull origin main
     (To get github from local).
-git branch 
-    (It is print all existing branch).
-git branch dev 
-    (To create a new branch).
-history 
-    (To print all previous branches).
+git log OR git log --oneline
+    (To print all history with details or in one line(line by line)).
+git fatch 
+    (To get all branches from github to local).
+git pull 
+    (To get all chenges from github to local).
