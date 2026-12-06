@@ -2,3 +2,52 @@ Now let's learn about basic to advance Git and GitHub and also GitLab and BigBuk
 Now let talk about some termonology......
 SCM -> (System Code Manager).
 VCS -> (Version Control System).
+
+
+New Topic is Branches
+Branches is a kind of line that denoted the how meny changes is gooing on, it means it just how about the colabration of the people.
+The default branch on Github is main.
+some command related to branching concept.
+
+
+      git branch        
+      git switch main                                                                                    
+      git checkout -b tester                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+      git remote add origin https://github.com/kalicharanchauhan/Demo-for-Devops.git                                     -M main                                                                                                 
+      git push oringin main                                                                                              
+      git push -u origing main                                                                                           
+      git remote add origin https://github.com/kalicharanchauhan/Demo-for-Devops.git                                     
+      git push -u origin main                                                                                                                                                                                                                                                                                                                                                                                                                          
+      git push origin main                                                                                               
+      clear                                                                                                              
+      git push origin main                                                                                               
+      clear                                                                                                              
+      git log --oneline                                                                                                                                                                                                    
+      clear                                                                                                              
+      git add                                                                                                            
+      git add .                                                                                                          
+      git commit -m "new commit"                                                                                         
+      git push origin main                                                                                               
+      clear                                                                                                              
+      git status                                                                                                         
+      git switch de                                                                                                      
+      git switch div                                                                                                                                                                                                             
+      git switch dev                                                                                                     
+      clear                                                                                                              
+      git push origin dev                                                                                                
+      clear                                                                                                                                                                                                                
+      clear                                                                                                              
+      git push origin main                                                                                               
+      git add .                                                                                                          
+      git commit -m "this is new commit"                                                                                 
+      git push origin main                                                                                               
+      git fetcg origin                                                                                                   
+      git fetch origin                                                                                                   
+      git merge origin/main                                                                                              
+      git add .                                                                                                          
+      git commit -m "after some problem"                                                                                 
+      git push origin main                                                                                               
+      clear                                                                                                                                                                                                                      
+      clear                                                                                                              
+      git add .  
+Now we talk about hooks 
