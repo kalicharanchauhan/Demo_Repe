@@ -24,7 +24,7 @@ git pull origin main
     (To get github from local).
 git log OR git log --oneline
     (To print all history with details or in one line(line by line)).
-git fatch 
+git fatch origin main
     (To get all branches from github to local).
-git pull 
-    (To get all chenges from github to local).
+git history 
+    (To see all previous command).
